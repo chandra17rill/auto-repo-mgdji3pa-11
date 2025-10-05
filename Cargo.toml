@@ -1,0 +1,6 @@
+[package]
+name = "auto-repo-mgdji3pa-11"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
